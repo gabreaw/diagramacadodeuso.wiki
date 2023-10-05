@@ -21,7 +21,7 @@ Introdução
 1.1 Resumo do Projeto (Descrição textual)
 
 *Visão Geral:*
-O diagrama mostra um sistema de mercado. Esse mercado é onde ocorrem atividades relacionadas a produtos e clientes. Os atores principais envolvidos são "Cliente" (C), "Caixa" (Ca), "Funcionário" (F) e "Gerente" (G). Cada um desses atores tem um papel especifico dentro do mercado.
+O diagrama mostra um sistema de mercado. Esse mercado é onde ocorrem atividades relacionadas a produtos e clientes. Os atores principais envolvidos são "Cliente" (C), "Caixa" (Ca), "Funcionário" (F) e "Gerente" (G). Cada um desses atores tem um papel específico dentro do mercado.
 
 *Clientes:*
 Os clientes são representados pelo ator "Cliente" (C). Eles têm várias interações dentro do mercado, que são representadas por casos de uso identificados como:
