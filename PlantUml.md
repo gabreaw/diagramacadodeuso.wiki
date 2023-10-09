@@ -38,7 +38,7 @@ Além dos clientes, há outros atores desempenhando funções importantes no mer
 - **Funcionário** (F): Os funcionários são responsáveis pelo gerenciamento do estoque de produtos e desempenham outras tarefas relacionadas ao funcionamento do mercado.
 - **Gerente** (G): Os gerentes supervisionam o mercado em geral e têm a responsabilidade de gerenciar o estoque de produtos.
 
-Plataforma de Desenvolvimento:
+1.2 Plataforma de Desenvolvimento:
 A plataforma de desenvolvimento é o ambiente no qual o sistema POST é projetado, desenvolvido e testado. Isso inclui as ferramentas de software, linguagens de programação e hardware utilizados para criar o sistema. As principais características da plataforma de desenvolvimento podem incluir:
 
 Linguagem de Programação: O sistema POST pode ser desenvolvido em linguagens de programação comuns, como Java, C#, Python, ou até mesmo em linguagens específicas para sistemas de ponto de venda.
@@ -49,7 +49,7 @@ Banco de Dados: Um sistema POST geralmente requer um banco de dados para armazen
 
 Plataforma de Hardware: O hardware usado para o desenvolvimento pode variar, mas os desenvolvedores geralmente usam computadores pessoais ou estações de trabalho poderosas para criar e testar o software.
 
-Plataforma de Operação:
+1.3 Plataforma de Operação:
 A plataforma de operação é o ambiente no qual o sistema POST é executado e usado no dia a dia. Isso inclui o hardware, sistema operacional e outros componentes necessários para que o sistema funcione corretamente. Algumas características da plataforma de operação podem ser:
 
 Hardware de Terminal de Ponto de Venda: Isso inclui o hardware específico, como leitores de código de barras, impressoras de recibos, telas sensíveis ao toque e qualquer dispositivo de entrada ou saída necessário para as operações de vendas.
@@ -58,11 +58,69 @@ Sistema Operacional: O sistema POST pode ser executado em sistemas operacionais 
 
 Conexões de Rede: Para sistemas POST em ambientes de varejo, a conectividade de rede é essencial para processar pagamentos e manter registros atualizados. Isso pode envolver conexões com a Internet ou redes locais.
 
-Definição de Siglas:
+1.4 Definição de Siglas:
 
 POST: Point of Sale Terminal (Terminal de Ponto de Venda) - Refere-se ao sistema automatizado utilizado para processar transações de vendas em estabelecimentos comerciais.
 
 IDE: Integrated Development Environment (Ambiente de Desenvolvimento Integrado) - Uma ferramenta de software que ajuda os desenvolvedores a criar, depurar e testar código de forma eficiente.
 
 SGBD: Sistema de Gerenciamento de Banco de Dados - Um software que gerencia o armazenamento, organização e recuperação de dados em um banco de dados.
+
+1.5.1: Front-end e Back-end
+
+1.6: Funções Básicas:
+
+Registrar Produtos (R1.1): O sistema deve permitir que os vendedores registrem os produtos selecionados pelos clientes, incluindo a quantidade e o preço de cada item.
+
+Calcular Total (R1.2): O sistema deve calcular o total da compra com base nos produtos registrados, aplicando os preços corretos e considerando quaisquer descontos ou impostos aplicáveis.
+
+Processar Pagamentos (R1.3): O sistema deve facilitar o pagamento das compras, aceitando diferentes métodos de pagamento, como dinheiro, cartão de crédito, débito ou outras formas de pagamento eletrônico.
+
+Emitir Recibos (R1.4): Após o pagamento, o sistema deve gerar um recibo para o cliente, fornecendo detalhes da compra, incluindo itens, preços, impostos e informações de pagamento.
+
+Funções Adicionais:
+5. Gerenciar Estoque (R2.1): O sistema deve atualizar automaticamente o estoque de produtos, subtraindo a quantidade vendida e fornecendo alertas quando os níveis de estoque estiverem baixos.
+
+Relatórios de Vendas (R2.2): O sistema deve gerar relatórios detalhados de vendas, permitindo que os gerentes analisem o desempenho das vendas, identifiquem tendências e tomem decisões informadas.
+
+Segurança de Dados (R3.1): O sistema deve garantir a segurança dos dados sensíveis, como informações de pagamento dos clientes, protegendo-os contra acesso não autorizado e possíveis ameaças.
+
+Interface de Usuário Amigável (R3.2): O sistema deve ter uma interface de usuário intuitiva e amigável para os vendedores, minimizando erros e facilitando o processo de venda.
+
+1.7: 
+Vendedores/Caixas:
+
+Cargo ou Função: Vendedores ou caixas de estabelecimentos comerciais.
+Permissão de Acesso: Acesso total às funções de venda e registro de produtos.
+Frequência de Uso: Uso diário ou frequente, dependendo do turno de trabalho.
+Nível de Instrução: Pode variar de ensino médio a graduação, com ênfase em treinamento específico para o sistema POST.
+Proficiência no Processo de Negócio: Deve ser altamente proficiente nas operações de vendas e no conhecimento dos produtos vendidos.
+Proficiência em Informática: Geralmente, deve ter um nível básico a intermediário de proficiência em informática para operar o sistema POST.
+
+Gerentes de Estabelecimento:
+
+Cargo ou Função: Gerentes ou supervisores do estabelecimento comercial.
+Permissão de Acesso: Acesso total ao sistema, incluindo relatórios e funções administrativas.
+Frequência de Uso: Uso regular para monitoramento das operações.
+Nível de Instrução: Pode variar de graduação a níveis mais elevados, dependendo da complexidade da gestão.
+Proficiência no Processo de Negócio: Deve ter um profundo conhecimento do funcionamento do negócio e das operações de vendas.
+Proficiência em Informática: Pode variar de intermediário a avançado, pois os gerentes podem precisar analisar dados e gerar relatórios.
+
+Clientes:
+
+Cargo ou Função: Clientes que frequentam o estabelecimento para fazer compras.
+Permissão de Acesso: Não têm acesso ao sistema, mas interagem com ele por meio dos vendedores/caixas.
+Frequência de Uso: Uso ocasional durante as compras.
+Nível de Instrução: Variado, dependendo do público-alvo do estabelecimento.
+Proficiência no Processo de Negócio: Não é necessário conhecimento profundo do processo de vendas, mas deve ser capaz de fazer escolhas de compra.
+Proficiência em Informática: Varia amplamente, mas não é um requisito, pois os clientes não operam o sistema.
+
+Técnicos de Suporte (Opcional):
+
+Cargo ou Função: Equipe de suporte técnico responsável por manter e solucionar problemas do sistema POST.
+Permissão de Acesso: Acesso total para manutenção e solução de problemas.
+Frequência de Uso: Uso conforme necessário para suporte técnico.
+Nível de Instrução: Geralmente, devem ter níveis mais elevados de instrução e treinamento em TI.
+Proficiência no Processo de Negócio: Deve ter conhecimento suficiente do sistema e das operações de vendas para solucionar problemas.
+Proficiência em Informática: Deve ter proficiência avançada em informática e conhecimento técnico específico do sistema POST.
 
