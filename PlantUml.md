@@ -17,28 +17,28 @@ Gabriel Adolf Worm
 
 Chapecó, 04 de outubro de 2023
 
-Introdução
-1.1 Resumo do Projeto (Descrição textual)
+##1 - Introdução
+##1.1 Resumo do Projeto (Descrição textual)
 
-*Visão Geral:*
+###*Visão Geral:*
 O diagrama mostra um sistema de mercado. Esse mercado é onde ocorrem atividades relacionadas a produtos e clientes. Os atores principais envolvidos são "Cliente" (C), "Caixa" (Ca), "Funcionário" (F) e "Gerente" (G). Cada um desses atores tem um papel específico dentro do mercado.
 
-*Clientes:*
+###*Clientes:*
 Os clientes são representados pelo ator "Cliente" (C). Eles têm várias interações dentro do mercado, que são representadas por casos de uso identificados como:
 1. **Pesquisar Produtos:** Os clientes podem pesquisar produtos dentro do mercado para encontrar o que desejam comprar.
 2. **Adicionar ao Carrinho:** Eles podem selecionar produtos e adicioná-los aos carrinhos de compras.
 3. **Realizar Pagamento:** Para concluir a compra, os clientes realizam o pagamento dos produtos selecionados.
 
-*Objetivos:*
+###*Objetivos:*
 Os principais objetivos dos clientes no mercado são encontrar produtos desejados, adicioná-los ao carrinho e concluir a compra com sucesso. Esses objetivos são refletidos nos casos de uso mencionados anteriormente.
 
-*Funções:*
+###*Funções:*
 Além dos clientes, há outros atores desempenhando funções importantes no mercado:
 - **Caixa** (Ca): Os caixas têm a função de processar o pagamento dos produtos selecionados pelos clientes.
 - **Funcionário** (F): Os funcionários são responsáveis pelo gerenciamento do estoque de produtos e desempenham outras tarefas relacionadas ao funcionamento do mercado.
 - **Gerente** (G): Os gerentes supervisionam o mercado em geral e têm a responsabilidade de gerenciar o estoque de produtos.
 
-1.2 Plataforma de Desenvolvimento:
+##1.2 Plataforma de Desenvolvimento:
 A plataforma de desenvolvimento é o ambiente no qual o sistema POST é projetado, desenvolvido e testado. Isso inclui as ferramentas de software, linguagens de programação e hardware utilizados para criar o sistema. As principais características da plataforma de desenvolvimento podem incluir:
 
 Linguagem de Programação: O sistema POST pode ser desenvolvido em linguagens de programação comuns, como Java, C#, Python, ou até mesmo em linguagens específicas para sistemas de ponto de venda.
@@ -49,7 +49,7 @@ Banco de Dados: Um sistema POST geralmente requer um banco de dados para armazen
 
 Plataforma de Hardware: O hardware usado para o desenvolvimento pode variar, mas os desenvolvedores geralmente usam computadores pessoais ou estações de trabalho poderosas para criar e testar o software.
 
-1.3 Plataforma de Operação:
+##1.3 Plataforma de Operação:
 A plataforma de operação é o ambiente no qual o sistema POST é executado e usado no dia a dia. Isso inclui o hardware, sistema operacional e outros componentes necessários para que o sistema funcione corretamente. Algumas características da plataforma de operação podem ser:
 
 Hardware de Terminal de Ponto de Venda: Isso inclui o hardware específico, como leitores de código de barras, impressoras de recibos, telas sensíveis ao toque e qualquer dispositivo de entrada ou saída necessário para as operações de vendas.
@@ -58,7 +58,7 @@ Sistema Operacional: O sistema POST pode ser executado em sistemas operacionais 
 
 Conexões de Rede: Para sistemas POST em ambientes de varejo, a conectividade de rede é essencial para processar pagamentos e manter registros atualizados. Isso pode envolver conexões com a Internet ou redes locais.
 
-1.4 Definição de Siglas:
+##1.4 Definição de Siglas:
 
 POST: Point of Sale Terminal (Terminal de Ponto de Venda) - Refere-se ao sistema automatizado utilizado para processar transações de vendas em estabelecimentos comerciais.
 
@@ -66,9 +66,9 @@ IDE: Integrated Development Environment (Ambiente de Desenvolvimento Integrado) 
 
 SGBD: Sistema de Gerenciamento de Banco de Dados - Um software que gerencia o armazenamento, organização e recuperação de dados em um banco de dados.
 
-1.5.1: Front-end e Back-end
+###1.5.1: Front-end e Back-end
 
-1.6: Funções Básicas:
+##1.6: Funções Básicas:
 
 Registrar Produtos (R1.1): O sistema deve permitir que os vendedores registrem os produtos selecionados pelos clientes, incluindo a quantidade e o preço de cada item.
 
@@ -87,7 +87,7 @@ Segurança de Dados (R3.1): O sistema deve garantir a segurança dos dados sens�
 
 Interface de Usuário Amigável (R3.2): O sistema deve ter uma interface de usuário intuitiva e amigável para os vendedores, minimizando erros e facilitando o processo de venda.
 
-1.7: 
+##1.7: 
 Vendedores/Caixas:
 
 Cargo ou Função: Vendedores ou caixas de estabelecimentos comerciais.
@@ -124,7 +124,7 @@ Nível de Instrução: Geralmente, devem ter níveis mais elevados de instruçã
 Proficiência no Processo de Negócio: Deve ter conhecimento suficiente do sistema e das operações de vendas para solucionar problemas.
 Proficiência em Informática: Deve ter proficiência avançada em informática e conhecimento técnico específico do sistema POST.
 
-2.2.1:
+##2.2.1:
 Os clientes vão ao mercado para comprar produtos.
 Os caixas passam os produtos dos clientes
 Os funcionários cuidam do estoque de produtos e outras tarefas no mercado.
