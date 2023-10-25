@@ -154,3 +154,48 @@ G -- Estoque
 Ca -- Pagamento
 Ca -- Adicionar
 @enduml
+
+### 2.2.2 Fluxos dos casos de uso (Casos de Uso
+Expandidos e Diagramas de Atividades)
+
+## 2.3 Requisitos não-funcionais
+### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo
+de resposta das interfaces e/ou impressão de relatórios)
+Requisitos de desempenho devem ser especificados de forma
+quantitativa e mensurável.
+### 2.3.2 Requisitos de dados persistentes (Sistemas de
+gerenciamento de banco de dados e modelo de
+persistência)
+Descrevem-se aqui estruturas lógicas de dados persistentes (que
+mantém seu valor após a execução do programa) que sejam usadas pelo
+produto. Cada estrutura de dados pode ser, por exemplo, um arquivo
+convencional ou uma tabela em um banco de dados.
+INCLUIR AQUI O MODELO DE BANCO DE DADOS
+### 2.3.3 Restrições ao desenho
+Restrições de projeto impostas por padrões externos, com
+influência da legislação, tipo legislação fiscal municipal, estadual e
+federal.
+### 2.3.4 Atributos de Qualidade
+Indica os atributos de qualidade, seguindo as características e
+subcaracterísticas recomendadas pela norma ISO-9126, ou mais atual.
+
+## 2.4 Objetos/Classes
+### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio
+(Classes, Associações, nomes das associações,
+Multiplicidades e Atributos)
+### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e
+Operações) de Casos de Uso (denotando as mensagens
+entre os objetos do domínio para atender ao Caso de Uso).
+### 2.4.3 Contratos (das Operações do DSS)
+### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes,
+Associações, nomes das associações, Multiplicidades,
+
+Atributos e Métodos). Atribuição de responsabilidades com
+GRASP (General Responsibility Assignment Software
+Patterns) que são um conjunto de princípios e diretrizes para
+atribuição de responsabilidades em projetos de software
+orientados a objetos.
+
+## 3 Análise de UCP
+As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case
+Points - UCP. (COCOMO, Planning Poker e APF).
