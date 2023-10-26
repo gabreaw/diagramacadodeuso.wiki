@@ -157,6 +157,20 @@ Ca -- Adicionar
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso
 Expandidos e Diagramas de Atividades)
+1. **Pré-condições para a Realização do Caso de Uso:**
+   - As pré-condições descrevem o estado do sistema que deve ser verdadeiro antes que o caso de uso possa ser executado com sucesso. Essas condições fornecem contexto e garantem que o caso de uso seja executado nas circunstâncias apropriadas. Por exemplo, para o caso de uso "Processar Pagamentos," uma pré-condição pode ser "Carrinho de compras não vazio."
+
+2. **Fluxo Principal do Caso de Uso (Sucesso):**
+   - O fluxo principal descreve a sequência de passos que ocorrem quando o caso de uso é executado sem problemas. Ele é uma narrativa detalhada das ações dos atores e do sistema à medida que interagem. Isso ajuda a equipe de desenvolvimento a entender como o sistema deve funcionar em condições ideais.
+
+3. **Fluxos Alternativos do Caso de Uso:**
+   - Os fluxos alternativos abordam cenários que divergem do fluxo principal. Isso pode incluir erros, exceções, opções ou caminhos alternativos que os atores podem seguir. A documentação dos fluxos alternativos ajuda a identificar e lidar com situações não ideais que podem surgir durante a execução do caso de uso.
+
+4. **Descrições Mais Formais (se necessário):**
+   - Se o caso de uso for complexo e exigir uma explicação mais detalhada, é possível incluir diagramas de estado ou de atividade. Os diagramas de estado são úteis para representar o comportamento interno do sistema em resposta a eventos, enquanto os diagramas de atividade podem ser usados para modelar fluxos de trabalho detalhados.
+
+5. **Observações:**
+   - As observações permitem incluir informações adicionais, esclarecimentos ou considerações específicas sobre o caso de uso. Isso pode incluir requisitos não funcionais, informações sobre interfaces de usuário, ou outras notas relevantes.
 
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo
