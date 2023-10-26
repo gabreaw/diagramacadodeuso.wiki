@@ -156,7 +156,7 @@ Ca -- Adicionar
 @enduml
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso
-Expandidos e Diagramas de Atividades)
+### Expandidos e Diagramas de Atividades)
 1. **Pré-condições para a Realização do Caso de Uso:**
    - As pré-condições descrevem o estado do sistema que deve ser verdadeiro antes que o caso de uso possa ser executado com sucesso. Essas condições fornecem contexto e garantem que o caso de uso seja executado nas circunstâncias apropriadas. Por exemplo, para o caso de uso "Processar Pagamentos," uma pré-condição pode ser "Carrinho de compras não vazio."
 
