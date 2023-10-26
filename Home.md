@@ -1,4 +1,4 @@
-> # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ -
+ # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ -
  # UNOCHAPECÓ
  # ESCOLA POLITÉCNICA
 
@@ -90,39 +90,40 @@ Interface de Usuário Amigável (R3.2): O sistema deve ter uma interface de usu�
 ## 1.7: 
 Vendedores/Caixas:
 
-Cargo ou Função: Vendedores ou caixas de estabelecimentos comerciais.
-Permissão de Acesso: Acesso total às funções de venda e registro de produtos.
-Frequência de Uso: Uso diário ou frequente, dependendo do turno de trabalho.
-Nível de Instrução: Pode variar de ensino médio a graduação, com ênfase em treinamento específico para o sistema POST.
-Proficiência no Processo de Negócio: Deve ser altamente proficiente nas operações de vendas e no conhecimento dos produtos vendidos.
-Proficiência em Informática: Geralmente, deve ter um nível básico a intermediário de proficiência em informática para operar o sistema POST.
+> Cargo ou Função: Vendedores ou caixas de estabelecimentos comerciais.
+> Permissão de Acesso: Acesso total às funções de venda e registro de produtos.
+> Frequência de Uso: Uso diário ou frequente, dependendo do turno de trabalho.
+> Nível de Instrução: Pode variar de ensino médio a graduação, com ênfase em treinamento específico para o sistema POST.
+> Proficiência no Processo de Negócio: Deve ser altamente proficiente nas operações de vendas e no conhecimento dos produtos vendidos.
+> Proficiência em Informática: Geralmente, deve ter um nível básico a intermediário de proficiência em informática para operar o sistema POST.
 
 Gerentes de Estabelecimento:
 
-Cargo ou Função: Gerentes ou supervisores do estabelecimento comercial.
-Permissão de Acesso: Acesso total ao sistema, incluindo relatórios e funções administrativas.
-Frequência de Uso: Uso regular para monitoramento das operações.
-Nível de Instrução: Pode variar de graduação a níveis mais elevados, dependendo da complexidade da gestão.
-Proficiência no Processo de Negócio: Deve ter um profundo conhecimento do funcionamento do negócio e das operações de vendas.
-Proficiência em Informática: Pode variar de intermediário a avançado, pois os gerentes podem precisar analisar dados e gerar relatórios.
+> Cargo ou Função: Gerentes ou supervisores do estabelecimento comercial.
+> Permissão de Acesso: Acesso total ao sistema, incluindo relatórios e funções administrativas.
+> Frequência de Uso: Uso regular para monitoramento das operações.
+> Nível de Instrução: Pode variar de graduação a níveis mais elevados, dependendo da complexidade da gestão.
+> Proficiência no Processo de Negócio: Deve ter um profundo conhecimento do funcionamento do negócio e das operações de vendas.
+> Proficiência em Informática: Pode variar de intermediário a avançado, pois os gerentes podem precisar analisar dados e gerar relatórios.
 
 Clientes:
 
-Cargo ou Função: Clientes que frequentam o estabelecimento para fazer compras.
-Permissão de Acesso: Não têm acesso ao sistema, mas interagem com ele por meio dos vendedores/caixas.
-Frequência de Uso: Uso ocasional durante as compras.
-Nível de Instrução: Variado, dependendo do público-alvo do estabelecimento.
-Proficiência no Processo de Negócio: Não é necessário conhecimento profundo do processo de vendas, mas deve ser capaz de fazer escolhas de compra.
-Proficiência em Informática: Varia amplamente, mas não é um requisito, pois os clientes não operam o sistema.
+> Cargo ou Função: Clientes que frequentam o estabelecimento para fazer compras.
+> Permissão de Acesso: Não têm acesso ao sistema, mas interagem com ele por meio dos vendedores/caixas.
+> Frequência de Uso: Uso ocasional durante as compras.
+> Nível de Instrução: Variado, dependendo do público-alvo do estabelecimento.
+> Proficiência no Processo de Negócio: Não é necessário conhecimento profundo do processo de vendas, mas deve ser capaz de fazer escolhas de 
+> compra.
+> Proficiência em Informática: Varia amplamente, mas não é um requisito, pois os clientes não operam o sistema.
 
 Técnicos de Suporte (Opcional):
 
-Cargo ou Função: Equipe de suporte técnico responsável por manter e solucionar problemas do sistema POST.
-Permissão de Acesso: Acesso total para manutenção e solução de problemas.
-Frequência de Uso: Uso conforme necessário para suporte técnico.
-Nível de Instrução: Geralmente, devem ter níveis mais elevados de instrução e treinamento em TI.
-Proficiência no Processo de Negócio: Deve ter conhecimento suficiente do sistema e das operações de vendas para solucionar problemas.
-Proficiência em Informática: Deve ter proficiência avançada em informática e conhecimento técnico específico do sistema POST.
+> Cargo ou Função: Equipe de suporte técnico responsável por manter e solucionar problemas do sistema POST.
+> Permissão de Acesso: Acesso total para manutenção e solução de problemas.
+> Frequência de Uso: Uso conforme necessário para suporte técnico.
+> Nível de Instrução: Geralmente, devem ter níveis mais elevados de instrução e treinamento em TI.
+> Proficiência no Processo de Negócio: Deve ter conhecimento suficiente do sistema e das operações de vendas para solucionar problemas.
+> Proficiência em Informática: Deve ter proficiência avançada em informática e conhecimento técnico específico do sistema POST.
 
 ## 2.2.1:
 Os clientes vão ao mercado para comprar produtos.
