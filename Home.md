@@ -158,7 +158,7 @@ Ca -- Pagamento
 Ca -- Adicionar
 @enduml
 
-https://github.com/gabreaw/diagramacadodeuso/blob/main/plantuml-diagram.svg
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/plantuml-diagram.svg)
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso
 ### Expandidos e Diagramas de Atividades)
