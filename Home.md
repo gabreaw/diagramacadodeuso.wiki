@@ -13,7 +13,9 @@
 
 Equipe (engenheiro e desenvolvedores):
 
+
 Gabriel Adolf Worm
+
 
 Chapecó, 04 de outubro de 2023
 
