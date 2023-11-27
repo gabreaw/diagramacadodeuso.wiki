@@ -202,6 +202,38 @@ subcaracterísticas recomendadas pela norma ISO-9126, ou mais atual.
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio
 (Classes, Associações, nomes das associações,
 Multiplicidades e Atributos)
+
+
+
+@startuml
+
+class Produto {
+  - Nome
+  - Preço
+  - CódigoBarras
+}
+
+class CarrinhoDeCompras {
+  - Itens: List<Produto>
+  - Cliente: Cliente
+}
+
+class Transacao {
+  - Data
+  - Total
+}
+
+class Cliente {
+  - Nome
+  - Email
+  - IDCliente
+}
+
+CarrinhoDeCompras --|> Produto : Itens
+CarrinhoDeCompras *-- Cliente : Cliente
+
+@enduml
+
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e
 Operações) de Casos de Uso (denotando as mensagens
 entre os objetos do domínio para atender ao Caso de Uso).
