@@ -203,6 +203,7 @@ subcaracterísticas recomendadas pela norma ISO-9126, ou mais atual.
 (Classes, Associações, nomes das associações,
 Multiplicidades e Atributos)
 
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/RP1D2i8m44RtEKNMGYvGf1HR5u985xt0q0OD91d9J5VgUJo0H-Z5h4t_K7VVC9atRv8HG-3MMI5g2qIo3DYqZF8cf5JoX4uFeGowU-8Gy-xLc3Fk80GWyPW6yxus_eA5pj5T-zQ8EB3sbCYZ8TwEy3HohD6UTJA51LK5y0GrJ1O5C0oXGWQxMXa7lrtt3eoDkuiL-rTGgNiw7vn4qp_FDcgMbOkjoBHlFX_t1W00.png)
 
 
 @startuml
