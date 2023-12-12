@@ -252,4 +252,10 @@ orientados a objetos.
 As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case
 Points - UCP. (COCOMO, Planning Poker e APF).
 
-![image](https://github.com/gabreaw/diagramacadodeuso/assets/114179771/a195ae4b-8709-4e61-a88d-0837defd0573)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela1.png)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela2.png)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela3.png)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela31.png)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela32.png)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela4.png)
+![](https://github.com/gabreaw/diagramacadodeuso/blob/main/tabelas/tabela41.png)
