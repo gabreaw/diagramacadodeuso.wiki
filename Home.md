@@ -251,3 +251,5 @@ orientados a objetos.
 ## 3 Análise de UCP
 As tabelas de escopo de valor do produto e tempo de desenvolvimento com Use Case
 Points - UCP. (COCOMO, Planning Poker e APF).
+
+![image](https://github.com/gabreaw/diagramacadodeuso/assets/114179771/a195ae4b-8709-4e61-a88d-0837defd0573)
